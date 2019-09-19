@@ -11,8 +11,6 @@ The basic skeleton consists of these components.
 - [Sidebar menu](https://github.com/compostrap/sidebar-menu-2)
 - [User logged](https://github.com/compostrap/user-logged)
 
-Others will increase over time.
-
 ## Dashboard extension
 
 Added some classes for text.
