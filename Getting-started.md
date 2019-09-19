@@ -24,6 +24,8 @@ Added some classes for text.
 | ![#fd7e14](https://placehold.it/15/fd7e14/000000?text=+) `#fd7e14`  | text-orange |
 | ![#20c997](https://placehold.it/15/20c997/000000?text=+) `#20c997`  | text-teal   |
 
+Other complementary classes.
+
 | Info        | Class name  |
 | ----------- | ----------- |
 | Fatty text  | text-bolder |
