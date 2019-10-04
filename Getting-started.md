@@ -1,15 +1,18 @@
-## Introduction
+**Introduction**
+
 Simple and fast dashbaord skeleton is build on Bootstrap. So you should be aware of how Bootstrap itself is used.
 The advantage is also knowledge of sass, npm, grunt.
 
-## Dashboard skeleton
+**Dashboard skeleton**
+
 The basic skeleton consists of these components.
 
 - [Sidebar skeleton](https://github.com/compostrap/sidebar-skeleton)
 - [Sidebar menu](https://github.com/compostrap/sidebar-menu-2)
 - [User logged](https://github.com/compostrap/user-logged)
 
-## Dashboard extension
+**Dashboard extension**
+
 Added some classes for text.
 
 | Color         | Class name         |
